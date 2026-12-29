@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082d68">
+  <meta name="description" content="Danh thiếp Nguyễn Minh Chánh — chọn ngôn ngữ và xem mặt trước, mặt sau.">
+  <meta property="og:title" content="Name Card — Nguyễn Minh Chánh">
+  <meta property="og:url" content="https://agui-env.github.io/namecard.html">
+  <link rel="canonical" href="https://agui-env.github.io/namecard.html">
+  <title>Name Card — Nguyễn Minh Chánh</title>
+  <link rel="icon" href="LOGO-AGUI.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="namecard-page">
+  <main class="namecard-shell">
+    <header class="namecard-header">
+      <a class="namecard-home" href="https://agui-env.github.io/">← <span>Trang chủ</span></a>
+      <p class="namecard-kicker">NGUYỄN MINH CHÁNH <span>·</span> B1</p>
+      <h1>NAME CARD</h1>
+      <p class="namecard-intro">Danh thiếp của tôi, có sẵn bằng ba ngôn ngữ.</p>
+    </header>
+
+    <section class="namecard-viewer" aria-label="Danh thiếp">
+      <div class="namecard-controls">
+        <div class="namecard-control-group" role="group" aria-label="Chọn ngôn ngữ">
+          <button type="button" class="namecard-tab is-active" data-language="vi" aria-pressed="true">VIETNAMESE</button>
+          <button type="button" class="namecard-tab" data-language="en" aria-pressed="false">ENGLISH</button>
+          <button type="button" class="namecard-tab" data-language="cn" aria-pressed="false">CHINESE</button>
+        </div>
+        <div class="namecard-control-group namecard-side-group" role="group" aria-label="Chọn mặt danh thiếp">
+          <button type="button" class="namecard-tab is-active" data-side="1" aria-pressed="true">MẶT TRƯỚC</button>
+          <button type="button" class="namecard-tab" data-side="2" aria-pressed="false">MẶT SAU</button>
+        </div>
+      </div>
+
+      <div class="namecard-document">
+        <img
+          id="namecard-image"
+          src="namecard_vi_front.png"
+          alt="Danh thiếp tiếng Việt — mặt trước"
+          width="1008"
+          height="576"
+        >
+      </div>
+
+      <div class="namecard-actions">
+        <span id="namecard-current" aria-live="polite">Tiếng Việt · Mặt trước</span>
+      </div>
+    </section>
+
+    <footer class="namecard-footer">
+      <a href="https://agui-env.github.io/">agui-env.github.io</a>
+      <span>Nguyễn Minh Chánh · 2026</span>
+    </footer>
+  </main>
+  <script>
+    const cards = {
+      vi: { front: "namecard_vi_front.png", back: "namecard_vi_back.png", label: "Tiếng Việt" },
+      en: { front: "namecard_en_front.png", back: "namecard_en_back.png", label: "English" },
+      cn: { front: "namecard_cn_front.png", back: "namecard_cn_back.png", label: "中文" }
+    };
+    const cardImage = document.querySelector("#namecard-image");
+    const currentLabel = document.querySelector("#namecard-current");
+    const languageButtons = document.querySelectorAll("[data-language]");
+    const sideButtons = document.querySelectorAll("[data-side]");
+    let selectedLanguage = "vi";
+    let selectedSide = 1;
+
+    function updateCard() {
+      const card = cards[selectedLanguage];
+      const sideLabel = selectedSide === 1 ? "Mặt trước" : "Mặt sau";
+      const face = selectedSide === 1 ? card.front : card.back;
+      cardImage.src = face;
+      cardImage.alt = `Danh thiếp ${card.label} — ${sideLabel.toLowerCase()}`;
+      currentLabel.textContent = `${card.label} · ${sideLabel}`;
+    }
+
+    languageButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        selectedLanguage = button.dataset.language;
+        languageButtons.forEach((item) => {
+          const isActive = item === button;
+          item.classList.toggle("is-active", isActive);
+          item.setAttribute("aria-pressed", String(isActive));
+        });
+        updateCard();
+      });
+    });
+
+    sideButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        selectedSide = Number(button.dataset.side);
+        sideButtons.forEach((item) => {
+          const isActive = item === button;
+          item.classList.toggle("is-active", isActive);
+          item.setAttribute("aria-pressed", String(isActive));
+        });
+        updateCard();
+      });
+    });
+
+    const cardPage = document.querySelector(".namecard-page");
+    ["contextmenu", "copy", "cut", "dragstart", "selectstart"].forEach((eventName) => {
+      cardPage.addEventListener(eventName, (event) => event.preventDefault());
+    });
+    cardPage.addEventListener("keydown", (event) => {
+      if ((event.ctrlKey || event.metaKey) && ["c", "x", "s", "p"].includes(event.key.toLowerCase())) {
+        event.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
