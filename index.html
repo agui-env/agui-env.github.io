@@ -3,211 +3,130 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f5f7">
-  <meta name="description" content="Nguyễn Minh Chánh — IT Support, quản trị hệ thống, phần cứng máy tính, hạ tầng và tự động hóa công nghệ.">
-  <meta name="author" content="Nguyễn Minh Chánh">
-  <meta property="og:title" content="Nguyễn Minh Chánh — IT Systems & Technology">
-  <meta property="og:description" content="Building Technology. Solving Problems. Creating Value.">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Nguyễn Minh Chánh — Portfolio IT Support, hệ thống máy tính và tự động hóa.">
+  <meta property="og:title" content="Nguyễn Minh Chánh | IT Support & Systems">
+  <meta property="og:description" content="Hồ sơ cá nhân, kinh nghiệm IT Support và các dự án công nghệ.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agui-env.github.io/">
-  <meta property="og:image" content="https://agui-env.github.io/LOGO-AGUI.png">
   <link rel="canonical" href="https://agui-env.github.io/">
-  <link rel="icon" href="LOGO-AGUI.png" type="image/jpeg">
-  <title>Nguyễn Minh Chánh — IT Systems & Technology</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="LOGO-AGUI.png" type="image/png">
+  <link rel="stylesheet" href="portfolio.css">
+  <title>Nguyễn Minh Chánh | IT Support & Systems</title>
 </head>
 <body>
+  <a class="skip-link" href="#main">Đến nội dung chính</a>
   <header class="site-header">
-    <nav class="nav wrap" aria-label="Điều hướng chính">
-      <a class="brand" href="#home" aria-label="Trang chủ Nguyễn Minh Chánh">Agui<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <nav class="container nav" aria-label="Điều hướng chính">
+      <a class="brand" href="#home" aria-label="Agui, trang chủ">Agui<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
       <div class="nav-links" id="nav-links">
         <a href="#about">Giới thiệu</a>
         <a href="#skills">Kỹ năng</a>
         <a href="#projects">Dự án</a>
-        <a href="#journey">Hành trình</a>
-        <a class="nav-contact" href="#contact">Liên hệ <span>↗</span></a>
+        <a href="#journey">Định hướng</a>
+        <a class="nav-contact" href="#contact">Liên hệ <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
-
-  <main>
-    <section class="hero wrap" id="home">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="status-dot"></span> IT SUPPORT · SYSTEMS · AUTOMATION</p>
-        <h1>Building technology.<br><span>Solving problems.</span></h1>
-        <p class="hero-lead">Xin chào, tôi là Nguyễn Minh Chánh</p>
-        <p class="hero-text">Tôi theo đuổi Công nghệ thông tin với định hướng phát triển chuyên sâu về hệ thống máy tính, hạ tầng công nghệ và các giải pháp kỹ thuật thực tiễn.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#about">Về tôi <span>↓</span></a>
-          <a class="button secondary" href="#projects">Khám phá dự án</a>
-          <a class="text-link" href="https://github.com/agui-env" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span> PORTFOLIO / IT SYSTEMS</p>
+        <h1 id="hero-title">Nguyễn<br>Minh Chánh<span class="accent">.</span></h1>
+        <p class="hero-role">IT Support <span>·</span> Systems <span>·</span> Automation</p>
+        <p class="hero-description">Tôi hỗ trợ người dùng, bảo trì hệ thống máy tính và tìm cách tự động hóa những công việc kỹ thuật thường ngày.</p>
+        <div class="actions">
+          <a class="button button-dark" href="#projects">Khám phá dự án <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#contact">Liên hệ</a>
         </div>
       </div>
-      <div class="hero-art reveal" aria-label="Ảnh chân dung Nguyễn Minh Chánh">
-        <div class="orb orb-one"></div>
-        <div class="orb orb-two"></div>
-        <img class="hero-avatar" src="AVATAR.jpg" alt="Nguyễn Minh Chánh trong trang phục công sở" width="768" height="1152">
-        <div class="floating-tag tag-top">⌘ IT Systems</div>
-        <div class="floating-tag tag-bottom">◉ Problem solving</div>
-      </div>
+      <figure class="portrait">
+        <div class="portrait-image"><img src="AVATAR.jpg" alt="Chân dung Nguyễn Minh Chánh" width="864" height="1184"></div>
+        <figcaption><span>NGUYỄN MINH CHÁNH</span><span>IT SUPPORT</span></figcaption>
+      </figure>
     </section>
-
-    <section class="intro-band">
-      <div class="wrap intro-inner reveal">
-        <p class="eyebrow">A LITTLE ABOUT MY APPROACH</p>
-        <h2>Không chỉ sửa cho chạy.<br><span>Còn tìm cách làm tốt hơn.</span></h2>
-        <p>Uy tín tạo nên thương hiệu — chất lượng xây dựng niềm tin. Tôi ưu tiên giải pháp dễ hiểu, dễ bảo trì và mang lại giá trị thực tế.</p>
+    <div class="summary-strip">
+      <div class="container summary-grid">
+        <div><span class="micro">KINH NGHIỆM</span><strong>Khoảng 2 năm</strong></div>
+        <div><span class="micro">CHUYÊN MÔN</span><strong>IT Support</strong></div>
+        <div><span class="micro">ĐỊNH HƯỚNG</span><strong>Systems & Automation</strong></div>
       </div>
-    </section>
-
-    <section class="section wrap" id="about">
-      <div class="section-heading reveal">
-        <p class="eyebrow">01 / ABOUT</p>
-        <h2>Giới thiệu</h2>
-        <p class="section-subtitle">Kỹ thuật thực tế, tư duy có hệ thống và tinh thần học hỏi liên tục.</p>
-      </div>
-      <div class="about-grid">
-        <article class="about-card large-card reveal">
-          <span class="card-symbol">◌</span>
-          <h3>Technology enthusiast.<br>Practical problem solver.</h3>
-          <p>Quan tâm đến IT Support, quản trị hệ thống, phần cứng máy tính, hạ tầng công nghệ và tự động hóa quy trình. Tôi thích đào sâu nguyên nhân thay vì chỉ xử lý phần ngọn.</p>
-        </article>
-        <article class="about-card reveal">
-          <span class="card-symbol">⌘</span>
-          <h3>Build with purpose.</h3>
-          <p>Ưu tiên công cụ hữu ích, quy trình rõ ràng và những giải pháp phù hợp với nhu cầu thực tế.</p>
-        </article>
-        <article class="about-card reveal">
-          <span class="card-symbol">↗</span>
-          <h3>Always exploring.</h3>
-          <p>Tiếp tục học Windows Server, Linux, mạng, bảo mật, tự động hóa và công nghệ mới.</p>
-        </article>
-      </div>
-
-      <article class="experience-card reveal">
-        <div>
-          <p class="eyebrow">PROFESSIONAL EXPERIENCE</p>
-          <h3>CÔNG TY CỔ PHẦN MÁY TÍNH Z1</h3>
+    </div>
+    <section class="section container" id="about">
+      <div class="section-head"><p class="kicker">01 / ABOUT</p><h2>Giới thiệu</h2></div>
+      <div class="about-layout">
+        <div class="prose">
+          <p class="lead">Tôi yêu thích việc tìm nguyên nhân sự cố và xây dựng giải pháp kỹ thuật dễ vận hành.</p>
+          <p>Tôi có kinh nghiệm hỗ trợ máy tính, triển khai hệ điều hành và phần mềm, tư vấn phần cứng và hỗ trợ người dùng. Hiện tôi tiếp tục phát triển kỹ năng quản trị hệ thống và tự động hóa.</p>
+        </div>
+        <article class="experience">
+          <p class="micro">KINH NGHIỆM LÀM VIỆC</p>
+          <h3>Công ty Cổ phần Máy tính Z1</h3>
           <p>IT Technical Support / Computer Technician</p>
-        </div>
-        <div>
-          <p>Khoảng 2 năm kinh nghiệm thực tế hỗ trợ và bảo trì máy tính, triển khai hệ điều hành và phần mềm, tư vấn phần cứng — phần mềm và hỗ trợ kỹ thuật cho người dùng.</p>
-          <div class="tags">
-            <span>Chẩn đoán máy tính</span><span>Cài đặt Windows</span><span>Triển khai phần mềm</span><span>Hỗ trợ kỹ thuật</span><span>Tài liệu kỹ thuật</span>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="section skills-section" id="skills">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <p class="eyebrow">02 / TOOLKIT</p>
-          <h2>Kỹ năng & lĩnh vực</h2>
-          <p class="section-subtitle">Những năng lực đã thực hành và các công nghệ đang được mở rộng.</p>
-        </div>
-        <div class="skill-grid">
-          <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Phần cứng & bảo trì</h3><p>Kiểm tra, nâng cấp, chẩn đoán và bảo trì máy tính cùng linh kiện.</p><div class="tags"><span>Hardware</span><span>Maintenance</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">▤</div><h3>Windows Administration</h3><p>Cài đặt hệ điều hành, cấu hình và triển khai phần mềm trong môi trường Windows.</p><div class="tags"><span>Windows 7–11</span><span>Deployment</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">⌥</div><h3>macOS & Hackintosh</h3><p>Khảo sát macOS, OpenCore và khả năng tương thích phần cứng Intel.</p><div class="tags"><span>macOS</span><span>OpenCore</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">◈</div><h3>Linux & Windows Server</h3><p>Đang tìm hiểu quản trị máy chủ, dịch vụ mạng và hệ điều hành Linux.</p><div class="tags"><span>Learning</span><span>Server</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">◎</div><h3>Networking</h3><p>Nắm cơ bản về kết nối mạng, xử lý sự cố và cấu hình thiết bị người dùng.</p><div class="tags"><span>LAN</span><span>Troubleshooting</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>Automation & Workflow</h3><p>Thử nghiệm script, công cụ triển khai và quy trình làm việc hiệu quả hơn.</p><div class="tags"><span>BAT / CMD</span><span>PowerShell</span><span>HTML / CSS / JS</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section wrap" id="projects">
-      <div class="section-heading reveal">
-        <p class="eyebrow">03 / SELECTED WORK</p>
-        <h2>Dự án & thử nghiệm</h2>
-        <p class="section-subtitle">Các hướng dự án và thử nghiệm công nghệ, phân biệt rõ trạng thái phát triển.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-featured reveal">
-          <div class="project-visual visual-install"><div class="window"><div class="window-bar"><i></i><i></i><i></i><span>Windows Deployment</span></div><div class="terminal"><p> &gt; Initializing setup...</p><p> &gt; Detecting operating system</p><p class="success">✓ Deployment workflow</p><div class="progress"><span></span></div></div></div></div>
-          <div class="project-info"><div class="project-meta"><span>01 / AUTOMATION</span><span class="project-status">Ongoing</span></div><h3>Windows Deployment & IT Automation</h3><p>Thử nghiệm quy trình cài đặt hệ điều hành, phần mềm theo lựa chọn và script hỗ trợ triển khai trên Windows.</p><div class="tags"><span>Windows</span><span>Batch</span><span>PowerShell</span></div><a class="project-link" href="https://github.com/agui-env/windows-auto-install-basicapp" target="_blank" rel="noreferrer">Xem repository <span>↗</span></a></div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-visual visual-macos"><div class="mac-window"><div class="mac-orb">⌘</div><strong>Windows Server Lab</strong><small>Services · Networking</small><div class="mac-line"></div><small>Lab in progress</small></div></div>
-          <div class="project-info"><div class="project-meta"><span>02 / SYSTEMS</span><span>Ongoing</span></div><h3>Windows Server Lab</h3><p>Môi trường thực hành định hướng tìm hiểu Active Directory, dịch vụ mạng và quản trị hệ thống Windows Server.</p><div class="tags"><span>Windows Server</span><span>Networking</span></div><span class="project-note">Tài liệu sẽ được bổ sung</span></div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-visual visual-tools"><div class="tool-stack"><span>EFI</span><span>KEXT</span><span>OP</span><span>INTEL</span></div><div class="tool-caption">RESEARCH<br>OPENCORE<br>& HARDWARE.</div></div>
-          <div class="project-info"><div class="project-meta"><span>03 / HACKINTOSH</span><span>Research</span></div><h3>Hackintosh & OpenCore</h3><p>Nghiên cứu EFI, kext và tương thích phần cứng khi triển khai macOS trên máy Intel.</p><div class="tags"><span>OpenCore</span><span>EFI</span><span>macOS</span></div><span class="project-note">Tài liệu nghiên cứu</span></div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-visual visual-web"><div class="browser-card"><div class="browser-dots">● ● ●</div><div class="browser-lines"><i></i><i></i><i></i></div><div class="browser-block"></div></div></div>
-          <div class="project-info"><div class="project-meta"><span>04 / BUSINESS</span><span>Concept</span></div><h3>A Gui POS Management System</h3><p>Ý tưởng công cụ hỗ trợ quản lý bán hàng và vận hành, đang ở giai đoạn xây dựng khái niệm và thử nghiệm.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>POS</span></div><span class="project-note">Chưa công bố demo</span></div>
+          <div class="tags"><span>Hỗ trợ người dùng</span><span>Bảo trì</span><span>Triển khai</span></div>
         </article>
       </div>
     </section>
-
-    <section class="section journey-section" id="journey">
-      <div class="wrap journey-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow">04 / MY JOURNEY</p>
-          <h2>Hành trình học hỏi</h2>
-          <p class="section-subtitle">Các mục tiêu đang được phát triển, chưa phải chứng chỉ hoặc thành tích đã hoàn thành.</p>
-        </div>
-        <div class="timeline reveal">
-          <div class="timeline-item"><span class="timeline-dot"></span><div><small>SYSTEMS</small><h3>Windows Server & Linux</h3><p>Quản trị máy chủ, dịch vụ mạng và triển khai môi trường lab.</p></div></div>
-          <div class="timeline-item"><span class="timeline-dot"></span><div><small>NETWORK</small><h3>CCNA & CCNA Security</h3><p>Định hướng củng cố kiến thức mạng và bảo mật hệ thống.</p></div></div>
-          <div class="timeline-item"><span class="timeline-dot"></span><div><small>DATA</small><h3>SQL & Data Recovery</h3><p>Tìm hiểu cơ sở dữ liệu, phục hồi dữ liệu và quy trình bảo toàn thông tin.</p></div></div>
-          <div class="timeline-item"><span class="timeline-dot"></span><div><small>LANGUAGE</small><h3>TOEIC · HSK 3 · JLPT N2</h3><p>Mục tiêu ngoại ngữ phục vụ học tập và làm việc trong môi trường công nghệ.</p></div></div>
+    <section class="section tinted" id="skills">
+      <div class="container">
+        <div class="section-head"><p class="kicker">02 / TOOLKIT</p><h2>Kỹ năng & lĩnh vực</h2><p>Những công nghệ tôi đã thực hành và đang tiếp tục tìm hiểu.</p></div>
+        <div class="skills-grid">
+          <article class="skill"><span class="index">01</span><h3>Phần cứng & bảo trì</h3><p>Chẩn đoán, nâng cấp và bảo trì máy tính, linh kiện.</p></article>
+          <article class="skill"><span class="index">02</span><h3>Windows</h3><p>Cài đặt hệ điều hành, cấu hình và triển khai phần mềm.</p></article>
+          <article class="skill"><span class="index">03</span><h3>Linux & Windows Server</h3><p>Đang tìm hiểu quản trị máy chủ và dịch vụ mạng.</p></article>
+          <article class="skill"><span class="index">04</span><h3>Networking</h3><p>Kết nối LAN, xử lý sự cố và cấu hình thiết bị người dùng.</p></article>
+          <article class="skill"><span class="index">05</span><h3>macOS & OpenCore</h3><p>Tìm hiểu khả năng tương thích phần cứng Intel với macOS.</p></article>
+          <article class="skill"><span class="index">06</span><h3>Automation</h3><p>Thử nghiệm Batch, PowerShell và công cụ hỗ trợ triển khai.</p></article>
         </div>
       </div>
     </section>
-
-    <section class="section wrap">
-      <div class="section-heading reveal">
-        <p class="eyebrow">05 / PHILOSOPHY</p>
-        <h2>Nguyên tắc làm việc</h2>
-      </div>
-      <div class="principles reveal">
-        <span>Uy tín</span><span>Trách nhiệm</span><span>Tính thực tế</span><span>Học liên tục</span><span>Tầm nhìn dài hạn</span>
-      </div>
-      <blockquote class="philosophy reveal">“Tôi không chỉ muốn sử dụng công nghệ. Tôi muốn hiểu nó, cải thiện nó và xây dựng những giải pháp tạo ra giá trị thực.”</blockquote>
-    </section>
-
-    <section class="section initiative-section">
-      <div class="wrap initiative-grid reveal">
-        <div>
-          <p class="eyebrow">BUSINESS INITIATIVE</p>
-          <h2>A GUI COMPUTER</h2>
-          <p>阿贵电脑 · Một hướng khởi nghiệp độc lập trong lĩnh vực máy tính, công nghệ và giải pháp số.</p>
-        </div>
-        <div class="initiative-list">
-          <span>A Gui Computer</span><span>A Gui Environment</span><span>A Gui Living</span><span>A Gui Housing</span><span>A Gui POS</span>
-          <small>Một số dự án còn ở giai đoạn ý tưởng hoặc phát triển.</small>
-        </div>
+    <section class="section container" id="projects">
+      <div class="section-head"><p class="kicker">03 / SELECTED WORK</p><h2>Dự án & thử nghiệm</h2><p>Một số hướng thực hành và nghiên cứu, cùng trạng thái hiện tại.</p></div>
+      <div class="projects-grid">
+        <article class="project">
+          <div class="project-art art-terminal" aria-hidden="true"><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>deployment</span></div><div class="terminal-lines"> &gt; Windows setup<br> &gt; Select applications<br><b> &gt; Ready to deploy</b></div></div></div>
+          <div class="project-body"><p class="micro">01 / AUTOMATION · ĐANG PHÁT TRIỂN</p><h3>Windows Deployment</h3><p>Thử nghiệm quy trình cài đặt Windows và ứng dụng theo lựa chọn bằng script hỗ trợ triển khai.</p><div class="tags"><span>Batch</span><span>PowerShell</span><span>Windows</span></div><a class="project-link" href="https://github.com/agui-env/windows-auto-install-basicapp" target="_blank" rel="noopener noreferrer">Xem repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-art art-server" aria-hidden="true"><div class="server-stack"><i></i><i></i><i></i></div></div>
+          <div class="project-body"><p class="micro">02 / SYSTEMS · ĐANG THỰC HÀNH</p><h3>Windows Server Lab</h3><p>Môi trường thực hành tìm hiểu Active Directory, dịch vụ mạng và quản trị Windows Server.</p><div class="tags"><span>Windows Server</span><span>Networking</span></div></div>
+        </article>
+        <article class="project">
+          <div class="project-art art-research" aria-hidden="true"><div class="research-mark">OC<span> / EFI</span></div></div>
+          <div class="project-body"><p class="micro">03 / RESEARCH · NGHIÊN CỨU</p><h3>Hackintosh & OpenCore</h3><p>Nghiên cứu EFI, kext và khả năng tương thích phần cứng Intel với macOS.</p><div class="tags"><span>OpenCore</span><span>EFI</span><span>macOS</span></div></div>
+        </article>
+        <article class="project">
+          <div class="project-art art-pos" aria-hidden="true"><div class="pos-mark"><i></i><i></i><i></i></div></div>
+          <div class="project-body"><p class="micro">04 / BUSINESS · Ý TƯỞNG</p><h3>A Gui POS</h3><p>Ý tưởng công cụ hỗ trợ quản lý bán hàng và vận hành, đang trong giai đoạn thử nghiệm.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>POS</span></div></div>
+        </article>
       </div>
     </section>
-
-    <section class="section wrap" id="contact">
-      <div class="contact-card reveal">
-        <p class="eyebrow">06 / GET IN TOUCH</p>
-        <h2>Have an idea?<br><span>Let’s make it work.</span></h2>
-        <p>Trao đổi về công nghệ, dự án, IT Support, hệ thống hoặc giải pháp kỹ thuật.</p>
-        <div class="contact-actions">
-          <a class="button primary" href="https://github.com/agui-env" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-          <a class="button secondary" href="mailto:minhchanh1502@gmail.com">Email <span>↗</span></a>
-          <a class="button secondary" href="tel:+84975502110">Gọi điện <span>↗</span></a>
-          <a class="button secondary" href="namecard.html">Name card</a>
+    <section class="section tinted" id="journey">
+      <div class="container journey-layout">
+        <div class="section-head"><p class="kicker">04 / GROWTH</p><h2>Định hướng phát triển</h2><p>Các mục tiêu học tập đang theo đuổi.</p></div>
+        <div class="timeline">
+          <article><span class="micro">SYSTEMS</span><h3>Windows Server & Linux</h3><p>Quản trị máy chủ và triển khai môi trường thực hành.</p></article>
+          <article><span class="micro">NETWORK</span><h3>CCNA</h3><p>Củng cố nền tảng mạng và quản trị hệ thống.</p></article>
+          <article><span class="micro">DATA</span><h3>SQL & phục hồi dữ liệu</h3><p>Tìm hiểu cơ sở dữ liệu và quy trình bảo toàn thông tin.</p></article>
+          <article><span class="micro">LANGUAGES</span><h3>TOEIC · HSK 3 · JLPT N2</h3><p>Phát triển ngoại ngữ phục vụ học tập và công việc.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="contact">
+      <div class="contact-panel">
+        <p class="kicker">05 / CONTACT</p><h2>Cùng trao đổi về công nghệ.</h2>
+        <p>Liên hệ với tôi về cơ hội IT Support, hệ thống hoặc các dự án kỹ thuật.</p>
+        <div class="actions">
+          <a class="button button-light" href="mailto:minhchanh1502@gmail.com">Gửi email <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="https://github.com/agui-env" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="button button-ghost" href="tel:+84975502110">Gọi điện</a>
+          <a class="button button-ghost" href="namecard.html">Danh thiếp</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="footer wrap">
-    <a class="brand" href="#home">chanh<span>.</span></a>
-    <p>Designed with curiosity. Built with purpose.</p>
-    <span>© <span id="year"></span> Nguyễn Minh Chánh</span>
-  </footer>
-  <script src="script.js"></script>
+  <footer class="container footer"><a class="brand" href="#home">Agui<span>.</span></a><span>© <span id="year">2027</span> Nguyễn Minh Chánh</span><a href="#home">Về đầu trang ↑</a></footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
